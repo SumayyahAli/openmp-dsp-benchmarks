@@ -18,20 +18,15 @@ The aim is to observe how minimal OpenMP lines of code affect runtime as data si
 - **Threads:** Default OpenMP configuration (`omp_get_max_threads()` = all logical processors).
 - **MATLAB usage:** Generating signals, designing FIR coefficients, and plotting results
 
-
 ## Sobel Filter
 
-<img width="800" height="1600" alt="image" src="https://github.com/user-attachments/assets/c9817bd9-da0d-46e0-a92b-203ad885a6fa" />
+<img width="800" alt="Sobel filter results" src="https://github.com/user-attachments/assets/c9817bd9-da0d-46e0-a92b-203ad885a6fa" />
 
 ## FIR (Low-Pass Filter)
 
-<img width="800" height="1600" alt="image" src="https://github.com/user-attachments/assets/c25f85d2-47cf-4e8c-8f6f-d6ff20d7ddf9" />
+<img width="800" alt="FIR low-pass filter results" src="https://github.com/user-attachments/assets/c25f85d2-47cf-4e8c-8f6f-d6ff20d7ddf9" />
 
+## Moving Average Filter
 
-## **Moving Average Filter**
-
-<img width="800" height="1600" alt="image" src="https://github.com/user-attachments/assets/98f2f889-c268-4c9e-ad4e-285d334b19d5" />
-
-
-
+<img width="800" alt="Moving average filter results" src="https://github.com/user-attachments/assets/98f2f889-c268-4c9e-ad4e-285d334b19d5" />
 
